@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d14">
+  <meta name="description" content="Premium leads, quality calls, and real performance from NextGenLeadNetwork.">
+  <link rel="canonical" href="https://leadnetworkmedia.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://leadnetworkmedia.app/">
+  <meta property="og:title" content="NextGenLeadNetwork — Premium Leads &amp; Live Calls">
+  <meta property="og:description" content="Premium leads, quality calls, and real performance from NextGenLeadNetwork.">
+  <title>NextGenLeadNetwork — Premium Leads &amp; Live Calls</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090d14;
+      --panel: #101c22;
+      --panel-light: #182332;
+      --line: rgba(175, 211, 167, 0.13);
+      --text: #f5f8fc;
+      --muted: #9aa8bb;
+      --green: #20d3a0;
+      --green-dark: #0eac7f;
+      --max: 1160px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    .wrap { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .grid-bg {
+      background-image: linear-gradient(rgba(111, 145, 178, .045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(111, 145, 178, .045) 1px, transparent 1px);
+      background-size: 70px 70px;
+    }
+
+    .site-header {
+      position: sticky;
+      z-index: 20;
+      top: 0;
+      border-bottom: 1px solid var(--line);
+      background: rgba(9, 13, 20, .92);
+      backdrop-filter: blur(16px);
+    }
+    .nav { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 780; letter-spacing: -.7px; white-space: nowrap; }
+    .brand span:last-child em { color: var(--green); font-style: normal; }
+    .brand-mark {
+      display: grid;
+      width: 44px;
+      height: 44px;
+      place-items: center;
+      border-radius: 13px;
+      color: #06120f;
+      background: var(--green);
+    }
+    .brand-mark svg { width: 23px; height: 23px; }
+    .nav-links { display: flex; align-items: center; gap: 30px; color: #bac5d3; font-size: 14px; }
+    .nav-links a:hover, .footer a:hover { color: var(--green); }
+    .nav-links .nav-cta { padding: 11px 17px; border-radius: 9px; color: #07120f; background: var(--green); font-weight: 750; }
+    .nav-links .nav-cta:hover, .button-primary:hover { background: #40e2b4; color: #07120f; }
+    .menu-toggle { display: none; padding: 8px; border: 0; color: var(--text); background: transparent; cursor: pointer; }
+    .menu-toggle svg { display: block; width: 25px; height: 25px; }
+
+    .hero { position: relative; overflow: hidden; padding: 106px 0 94px; border-bottom: 1px solid var(--line); }
+    .hero::before {
+      position: absolute;
+      top: -160px;
+      right: -120px;
+      width: 610px;
+      height: 610px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(23, 205, 155, .17), rgba(23, 205, 155, 0) 68%);
+      content: "";
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; display: grid; grid-template-columns: 1.12fr .88fr; align-items: center; gap: 64px; }
+    .eyebrow { margin: 0 0 20px; color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: .25em; text-transform: uppercase; }
+    .hero h1 { max-width: 700px; margin: 0; font-size: clamp(44px, 5.2vw, 68px); line-height: 1.07; letter-spacing: -.055em; }
+    .accent { color: var(--green); }
+    .hero-copy { max-width: 650px; margin: 25px 0 32px; color: #aab6c6; font-size: 18px; line-height: 1.8; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button {
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 19px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 720;
+      transition: transform .18s ease, background .18s ease, border-color .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { border-color: var(--green); color: #06120f; background: var(--green); }
+    .button-secondary { background: var(--panel-light); }
+    .button-outline { border-color: rgba(32, 211, 160, .42); color: var(--green); background: transparent; }
+    .button svg { width: 17px; height: 17px; }
+    .hero-art { position: relative; min-height: 390px; display: grid; place-items: center; }
+    .orbit { position: absolute; width: 360px; height: 360px; border: 1px solid rgba(32, 211, 160, .16); border-radius: 50%; }
+    .orbit::before, .orbit::after { position: absolute; border: 1px solid rgba(32, 211, 160, .11); border-radius: 50%; content: ""; }
+    .orbit::before { inset: 30px; }
+    .orbit::after { inset: 68px; }
+    .dashboard {
+      position: relative;
+      z-index: 1;
+      width: min(100%, 410px);
+      padding: 22px;
+      border: 1px solid rgba(171, 197, 222, .18);
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgba(25, 38, 53, .96), rgba(13, 20, 29, .96));
+      box-shadow: 0 30px 90px rgba(0, 0, 0, .45), 0 0 70px rgba(32, 211, 160, .09);
+      transform: rotate(2deg);
+    }
+    .dash-top { display: flex; align-items: center; justify-content: space-between; color: var(--muted); font-size: 12px; }
+    .live { display: inline-flex; align-items: center; gap: 7px; color: var(--green); }
+    .live::before { width: 7px; height: 7px; border-radius: 50%; background: var(--green); content: ""; box-shadow: 0 0 12px var(--green); }
+    .dash-number { margin: 23px 0 2px; font-size: 35px; font-weight: 800; letter-spacing: -1px; }
+    .dash-label { color: var(--muted); font-size: 12px; }
+    .chart { height: 116px; margin: 20px 0; padding: 12px 0 0; border-bottom: 1px solid var(--line); }
+    .chart svg { width: 100%; height: 100%; overflow: visible; }
+    .dash-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .stat { padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: rgba(255,255,255,.025); }
+    .stat strong { display: block; font-size: 16px; }
+    .stat span { color: var(--muted); font-size: 10px; }
+    .float-tag { position: absolute; z-index: 2; padding: 11px 15px; border: 1px solid rgba(32, 211, 160, .24); border-radius: 11px; background: #111b26; box-shadow: 0 15px 40px #0006; font-size: 12px; }
+    .float-tag b { color: var(--green); }
+    .tag-one { top: 45px; right: -5px; }
+    .tag-two { bottom: 43px; left: -9px; }
+
+    section { padding: 88px 0; }
+    .section-heading { max-width: 720px; margin: 0 auto 42px; text-align: center; }
+    .section-heading .eyebrow { margin-bottom: 13px; }
+    h2 { margin: 0; font-size: clamp(32px, 4vw, 46px); line-height: 1.15; letter-spacing: -.04em; }
+    .section-heading > p:last-child { margin: 16px 0 0; color: var(--muted); }
+    .about { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 72px; }
+    .about-art { position: relative; min-height: 340px; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(145deg, #14262c, #111a26 58%, #0c1118); }
+    .about-art::before { position: absolute; inset: 0; background: radial-gradient(circle at 30% 45%, rgba(32,211,160,.25), transparent 42%); content: ""; }
+    .network { position: absolute; inset: 0; display: grid; place-items: center; }
+    .network svg { width: 86%; max-height: 260px; }
+    .about-copy h2 { margin-bottom: 19px; }
+    .about-copy > p:not(.eyebrow) { color: var(--muted); }
+    .check-list { display: grid; gap: 13px; margin: 25px 0 28px; padding: 0; list-style: none; }
+    .check-list li { display: flex; align-items: center; gap: 11px; color: #d3dce6; }
+    .check { flex: 0 0 21px; width: 21px; height: 21px; display: grid; place-items: center; border-radius: 50%; color: #07120f; background: var(--green); font-size: 13px; font-weight: 900; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { padding: 24px; border: 1px solid var(--line); border-radius: 14px; background: linear-gradient(150deg, rgba(22,31,44,.9), rgba(13,19,28,.8)); }
+    .card-icon { width: 42px; height: 42px; display: grid; place-items: center; margin-bottom: 21px; border: 1px solid rgba(32,211,160,.2); border-radius: 11px; color: var(--green); background: rgba(32,211,160,.08); }
+    .card-icon svg { width: 21px; height: 21px; }
+    .card h3 { margin: 0 0 8px; font-size: 18px; letter-spacing: -.02em; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+    .two-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 18px; }
+    .solution-card { min-height: 205px; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; padding: 27px; border: 1px solid var(--line); border-radius: 14px; background: radial-gradient(ellipse at 85% 10%, rgba(32,211,160,.13), transparent 45%), var(--panel); }
+    .solution-card h3 { margin: 0 0 7px; font-size: 22px; }
+    .solution-card p { max-width: 520px; margin: 0 0 15px; color: var(--muted); }
+    .text-link { display: inline-flex; align-items: center; gap: 8px; color: var(--green); font-size: 14px; font-weight: 700; }
+    .text-link svg { width: 16px; height: 16px; }
+    .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+    .pillar { padding: 24px; }
+    .pillar + .pillar { border-left: 1px solid var(--line); }
+    .pillar strong { display: block; margin-bottom: 6px; color: var(--green); }
+    .pillar p { margin: 0; color: var(--muted); font-size: 14px; }
+    .verticals { background: linear-gradient(180deg, transparent, rgba(21, 33, 45, .35), transparent); }
+    .vertical-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 28px 0 0; }
+    .vertical-list span { padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; color: #c5d0dc; background: #101722; font-size: 13px; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px 20px; counter-reset: steps; }
+    .step { position: relative; padding: 22px 20px 22px 68px; border-top: 1px solid var(--line); counter-increment: steps; }
+    .step::before { position: absolute; top: 20px; left: 3px; color: var(--green); content: "0" counter(steps); font-size: 25px; font-weight: 800; letter-spacing: -.04em; }
+    .step h3 { margin: 0 0 7px; font-size: 17px; }
+    .step p { margin: 0; color: var(--muted); font-size: 13px; }
+    .benefits { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .benefit-box { padding: 28px; border: 1px solid var(--line); border-radius: 15px; background: var(--panel); }
+    .benefit-box h3 { margin: 0 0 17px; font-size: 21px; }
+    .benefit-box .check-list { margin: 0; gap: 12px; }
+    .benefit-box li { font-size: 14px; }
+    .three-feature { margin-top: 18px; }
+    .faq-list { max-width: 850px; margin: 0 auto; border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); }
+    summary { position: relative; padding: 20px 44px 20px 2px; cursor: pointer; font-weight: 700; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { position: absolute; top: 17px; right: 3px; color: var(--green); content: "+"; font-size: 24px; font-weight: 400; }
+    details[open] summary::after { content: "−"; }
+    details p { margin: -4px 38px 20px 2px; color: var(--muted); font-size: 14px; }
+    .contact-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 52px; align-items: start; }
+    .contact-copy h2 { margin-bottom: 16px; }
+    .contact-copy > p:not(.eyebrow) { color: var(--muted); }
+    .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; padding: 24px; border: 1px solid var(--line); border-radius: 15px; background: var(--panel); }
+    .field { display: grid; gap: 7px; }
+    .field-full { grid-column: 1 / -1; }
+    label { color: #d3dce6; font-size: 13px; font-weight: 650; }
+    input, select, textarea { width: 100%; border: 1px solid rgba(167,187,211,.19); border-radius: 8px; outline: none; color: var(--text); background: #0c121a; }
+    input, select { min-height: 43px; padding: 9px 11px; }
+    textarea { min-height: 100px; padding: 11px; resize: vertical; }
+    input:focus, select:focus, textarea:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgba(32,211,160,.1); }
+    .consent { display: flex; align-items: flex-start; gap: 9px; color: var(--muted); font-size: 12px; }
+    .consent input { width: 16px; min-height: 16px; margin-top: 2px; accent-color: var(--green); }
+    .form-note { grid-column: 1 / -1; margin: 0; color: var(--green); font-size: 13px; }
+    .cta { padding: 40px; border: 1px solid rgba(32,211,160,.25); border-radius: 18px; background: radial-gradient(ellipse at 85% 50%, rgba(32,211,160,.13), transparent 48%), #101822; }
+    .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+    .cta h2 { font-size: clamp(28px, 3.5vw, 38px); }
+    .cta p { max-width: 610px; margin: 12px 0 0; color: var(--muted); }
+    .footer { padding: 58px 0 24px; border-top: 1px solid var(--line); background: #080c12; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 35px; padding-bottom: 38px; }
+    .footer-brand p { max-width: 300px; color: var(--muted); font-size: 14px; }
+    .footer h4 { margin: 4px 0 15px; font-size: 13px; }
+    .footer ul { display: grid; gap: 10px; margin: 0; padding: 0; color: var(--muted); font-size: 13px; list-style: none; }
+    .copyright { display: flex; justify-content: space-between; gap: 20px; padding-top: 20px; border-top: 1px solid var(--line); color: #78879a; font-size: 12px; }
+
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 30px; }
+      .hero-art { min-height: 330px; }
+      .about { gap: 35px; }
+      .footer-grid { grid-template-columns: 1.5fr 1fr 1fr; }
+      .footer-brand { grid-column: 1 / -1; }
+    }
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 40px, var(--max)); }
+      .nav { min-height: 80px; }
+      .brand { gap: 10px; font-size: 16px; }
+      .brand-mark { width: 44px; height: 44px; }
+      .menu-toggle { display: block; }
+      .nav-links {
+        position: absolute;
+        top: calc(100% - 1px);
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        padding: 9px 20px 20px;
+        border-bottom: 1px solid var(--line);
+        background: #0b1018;
+      }
+      .nav-links.open { display: flex; flex-direction: column; }
+      .nav-links a { padding: 13px 3px; }
+      .nav-links .nav-cta { margin-top: 8px; padding: 12px 16px; text-align: center; }
+      .hero { padding: 95px 0 65px; }
+      .hero-inner { gap: 23px; }
+      .hero h1 { font-size: clamp(43px, 10vw, 62px); }
+      .hero-copy { margin: 25px 0 30px; font-size: 17px; line-height: 1.9; }
+      .actions { display: grid; grid-template-columns: 1fr; gap: 13px; }
+      .button { min-height: 56px; width: 100%; }
+      .hero-art { min-height: 315px; margin-top: 10px; }
+      .orbit { width: 300px; height: 300px; }
+      .dashboard { padding: 17px; }
+      .tag-one { right: -3px; }
+      .tag-two { left: -3px; }
+      section { padding: 70px 0; }
+      .section-heading { margin-bottom: 32px; }
+      .about, .cards, .two-cards, .benefits, .contact-grid { grid-template-columns: 1fr; }
+      .about { gap: 30px; }
+      .about-art { min-height: 250px; }
+      .cards { gap: 12px; }
+      .card { padding: 21px; }
+      .pillars { grid-template-columns: 1fr; }
+      .pillar + .pillar { border-top: 1px solid var(--line); border-left: 0; }
+      .steps { grid-template-columns: 1fr; gap: 5px; }
+      .step { min-height: 105px; }
+      .contact-grid { gap: 30px; }
+      .contact-form { grid-template-columns: 1fr; padding: 19px; }
+      .field-full { grid-column: auto; }
+      .cta { padding: 28px 22px; }
+      .cta-inner { align-items: flex-start; flex-direction: column; }
+      .cta .button { width: auto; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+      .footer-brand { grid-column: 1 / -1; }
+      .copyright { flex-direction: column; gap: 7px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="NextGenLeadNetwork home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M8.2 8.2a5.4 5.4 0 0 0 0 7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.5 5.5a9.2 9.2 0 0 0 0 13M18.5 5.5a9.2 9.2 0 0 1 0 13"/>
+            <circle cx="12" cy="12" r="1.3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>NextGen<em>Lead</em>Network</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-links" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <div class="nav-links" id="primary-links">
+        <a href="#about">About</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#verticals">Verticals</a>
+        <a href="#faq">FAQs</a>
+        <a class="nav-cta" href="#contact">Become a Partner <span aria-hidden="true">→</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero grid-bg" id="home">
+      <div class="hero-inner wrap">
+        <div>
+          <p class="eyebrow">● Premium leads. Quality calls. Real performance.</p>
+          <h1>Grow Your Business With <span class="accent">High-Quality Leads</span> &amp; Live Calls.</h1>
+          <p class="hero-copy">NextGenLeadNetwork connects trusted publishers, affiliates and advertisers through performance-driven lead generation, inbound calls, and live transfer solutions across multiple industries.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#publishers">Become a Publisher <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#publishers">Become an Affiliate</a>
+            <a class="button button-secondary" href="#advertisers">Become an Advertiser</a>
+            <a class="button button-outline" href="#verticals">Explore Our Verticals</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Live lead performance dashboard illustration">
+          <div class="orbit" aria-hidden="true"></div>
+          <div class="float-tag tag-one"><b>●</b> Live transfers <strong>+18.6%</strong></div>
+          <div class="dashboard">
+            <div class="dash-top"><span>NETWORK OVERVIEW</span><span class="live">LIVE</span></div>
+            <div class="dash-number">24,891</div>
+            <div class="dash-label">Qualified leads this month</div>
+            <div class="chart">
+              <svg viewBox="0 0 360 110" preserveAspectRatio="none" role="img" aria-label="Rising performance chart">
+                <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#20d3a0" stop-opacity=".28"/><stop offset="1" stop-color="#20d3a0" stop-opacity="0"/></linearGradient></defs>
+                <path d="M0 87 C28 81 30 88 53 73 S82 79 105 59 S135 68 156 49 S187 57 210 34 S246 48 266 25 S301 38 322 17 S344 24 360 7 V110 H0Z" fill="url(#chartFill)"/>
+                <path d="M0 87 C28 81 30 88 53 73 S82 79 105 59 S135 68 156 49 S187 57 210 34 S246 48 266 25 S301 38 322 17 S344 24 360 7" fill="none" stroke="#20d3a0" stroke-width="3"/>
+              </svg>
+            </div>
+            <div class="dash-stats">
+              <div class="stat"><strong>92.4%</strong><span>VALIDATION</span></div>
+              <div class="stat"><strong>1.8s</strong><span>AVG. ROUTING</span></div>
+              <div class="stat"><strong>+24%</strong><span>THIS MONTH</span></div>
+            </div>
+          </div>
+          <div class="float-tag tag-two"><b>✓</b> Consent verified <strong>· In real time</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about wrap">
+        <div class="about-art" aria-hidden="true">
+          <div class="network">
+            <svg viewBox="0 0 520 300" fill="none">
+              <g stroke="#20d3a0" stroke-opacity=".35" stroke-width="1.4">
+                <path d="M86 147 191 70l118 32 105-51M86 147l98 92 125-38 105 51M191 70l-7 169m7-169 118 32-12 99m12-99 105-51M309 102l100-51M309 102l100 152M184 239l125-38"/>
+              </g>
+              <g fill="#0c151d" stroke="#20d3a0" stroke-width="2">
+                <circle cx="86" cy="147" r="10"/><circle cx="191" cy="70" r="12"/><circle cx="309" cy="102" r="15"/>
+                <circle cx="414" cy="51" r="10"/><circle cx="184" cy="239" r="11"/><circle cx="309" cy="201" r="13"/><circle cx="409" cy="254" r="10"/>
+              </g>
+              <circle cx="309" cy="102" r="5" fill="#20d3a0"/>
+            </svg>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">About NextGenLeadNetwork</p>
+          <h2>Connecting Businesses With <span class="accent">High-Intent Customers.</span></h2>
+          <p>We run the infrastructure between demand and supply — partner vetting, campaign management, real-time routing, compliance capture, tracking and payouts — connected to one centralized CRM.</p>
+          <ul class="check-list">
+            <li><span class="check">✓</span> Manually vetted publishers &amp; buyers</li>
+            <li><span class="check">✓</span> Consent and DNC checks on every lead</li>
+            <li><span class="check">✓</span> Exclusive and shared distribution</li>
+            <li><span class="check">✓</span> Transparent reporting for every partner</li>
+          </ul>
+          <a class="text-link" href="#how-it-works">More about us <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="solutions">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Our Lead Generation Solutions</p>
+          <h2>Every way to buy and sell <span class="accent">customer intent.</span></h2>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="card-icon" aria-hidden="true">▤</div><h3>Form Leads (Pay Per Lead)</h3><p>Consent-verified form leads with real-time validation and delivery.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">⌕</div><h3>Inbound Calls (Pay Per Call)</h3><p>High-intent callers routed by geography, hours and buyer capacity.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">⇄</div><h3>Live Call Transfers</h3><p>Qualified consumers transferred warm or blind directly to buyers.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">◈</div><h3>Exclusive &amp; Shared Leads</h3><p>Choose one-buyer exclusivity or cost-efficient shared distribution.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">↗</div><h3>Real-Time Distribution</h3><p>Leads and calls validated and routed to eligible buyers in milliseconds.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">▥</div><h3>Advanced Tracking &amp; Analytics</h3><p>Click, lead, call and payout attribution across every partner.</p></article>
+        </div>
+        <div class="two-cards">
+          <article class="solution-card"><h3>Inbound Calls</h3><p>Pay-per-call with exclusive, shared and qualified calls, duration-based payouts, geo and ZIP targeting, DNI tracking numbers, duplicate detection and caps.</p><a class="text-link" href="#contact">Learn more <span aria-hidden="true">→</span></a></article>
+          <article class="solution-card"><h3>Live Call Transfers</h3><p>Warm and blind transfers with real-time buyer availability, IVR qualification, capacity and concurrency limits, and automatic fallback routing.</p><a class="text-link" href="#contact">Learn more <span aria-hidden="true">→</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Lead quality principles">
+      <div class="pillars wrap">
+        <div class="pillar"><strong>Exclusive Leads</strong><p>Delivered to one buyer only — the highest-intent option for buyers who need first contact.</p></div>
+        <div class="pillar"><strong>Shared Leads</strong><p>Delivered to a limited number of buyers for efficient cost per acquisition at volume.</p></div>
+        <div class="pillar"><strong>Quality Assurance</strong><p>Consent capture, DNC suppression, duplicate detection, minimum call durations and buyer accept/reject controls.</p></div>
+      </div>
+    </section>
+
+    <section class="verticals" id="verticals">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">All Available Verticals</p>
+          <h2>100+ verticals across <span class="accent">nine industries.</span></h2>
+          <p>Every vertical supports inbound calls, live transfers, form leads, exclusive and shared leads.</p>
+        </div>
+        <div class="vertical-list" aria-label="Example lead verticals">
+          <span>Home Services</span><span>Insurance</span><span>Legal</span><span>Financial</span><span>Healthcare</span><span>Education</span><span>Automotive</span><span>Real Estate</span><span>Business Services</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">How Our Network Works</p>
+          <h2>From application <span class="accent">to payout.</span></h2>
+        </div>
+        <div class="steps">
+          <article class="step"><h3>Apply</h3><p>Publishers, affiliates and advertisers submit an application. A unique application ID is issued and our team is notified.</p></article>
+          <article class="step"><h3>Review &amp; Approval</h3><p>Applications are assigned to a partnerships manager, verified and approved, rejected or flagged for more information.</p></article>
+          <article class="step"><h3>Campaign Setup</h3><p>Advertisers request campaigns with targeting and caps. Publishers and affiliates apply to run approved campaigns.</p></article>
+          <article class="step"><h3>Traffic &amp; Tracking</h3><p>Partners receive tracking links, API keys and tracking numbers. Every click, lead and call is attributed.</p></article>
+          <article class="step"><h3>Routing &amp; Delivery</h3><p>Leads and calls are validated for consent, DNC, duplicates, geography and caps, then routed in real time.</p></article>
+          <article class="step"><h3>Reporting &amp; Payouts</h3><p>Qualified activity generates earnings and invoices, approved and paid through confirmed provider transactions.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Built for every partner</p>
+          <h2>Tools to move your <span class="accent">business forward.</span></h2>
+        </div>
+        <div class="benefits">
+          <article class="benefit-box" id="publishers">
+            <h3>Publisher Benefits</h3>
+            <ul class="check-list">
+              <li><span class="check">✓</span> Campaigns across 100+ verticals</li>
+              <li><span class="check">✓</span> Tracking links, sub IDs and dedicated tracking numbers</li>
+              <li><span class="check">✓</span> Server-to-server lead posting API</li>
+              <li><span class="check">✓</span> Real-time lead, call and transfer reports</li>
+              <li><span class="check">✓</span> Pending, approved and paid earnings visibility</li>
+              <li><span class="check">✓</span> Dedicated partner support</li>
+            </ul>
+          </article>
+          <article class="benefit-box" id="advertisers">
+            <h3>Advertiser Benefits</h3>
+            <ul class="check-list">
+              <li><span class="check">✓</span> Exact state, ZIP and hours targeting</li>
+              <li><span class="check">✓</span> Lead and call caps, budgets and concurrency limits</li>
+              <li><span class="check">✓</span> Accept or reject leads with reasons</li>
+              <li><span class="check">✓</span> Call recordings where legally permitted</li>
+              <li><span class="check">✓</span> Invoices, billing and dispute management</li>
+              <li><span class="check">✓</span> Consent records on every lead</li>
+            </ul>
+          </article>
+        </div>
+        <div class="cards three-feature">
+          <article class="card"><div class="card-icon" aria-hidden="true">↗</div><h3>Real-Time Lead Distribution</h3><p>Each lead is validated for consent, DNC, duplicates, geography and caps, then routed to the first eligible buyer in campaign order.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">▥</div><h3>Advanced Tracking &amp; Analytics</h3><p>Leads and calls by vertical, state, campaign, partner and buyer, with qualified call percentage and transfer success rate.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">✓</div><h3>Compliance First</h3><p>TCPA consent records, disclosure versions, audit trails and Do Not Call suppression built in.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2>Frequently asked <span class="accent">questions.</span></h2>
+        </div>
+        <div class="faq-list">
+          <details><summary>What is NextGenLeadNetwork?</summary><p>We connect vetted publishers, affiliates and advertisers through performance-driven lead, inbound call and live transfer programs.</p></details>
+          <details><summary>How do I become a partner?</summary><p>Submit an application with your business and traffic or campaign details. Our partnerships team will review it and follow up with next steps.</p></details>
+          <details><summary>Which verticals do you support?</summary><p>We support more than 100 verticals across nine industries, with availability depending on campaign and partner fit.</p></details>
+          <details><summary>What is the difference between exclusive and shared leads?</summary><p>Exclusive leads are delivered to one buyer. Shared leads may be delivered to a limited number of buyers under the campaign rules.</p></details>
+          <details><summary>How are calls qualified?</summary><p>Calls can be screened against campaign criteria such as geography, business hours, duration and buyer availability.</p></details>
+          <details><summary>How is consent handled?</summary><p>Consent and disclosure details are captured with each lead, with compliance checks applied as part of validation and delivery.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-grid wrap">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact &amp; Partnership</p>
+          <h2>Talk to our <span class="accent">partnerships team.</span></h2>
+          <p>Tell us about your traffic or your demand. We respond to every inquiry.</p>
+          <a class="text-link" href="#publishers">Become a partner <span aria-hidden="true">→</span></a>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="field"><label for="full-name">Full name *</label><input id="full-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="company">Company</label><input id="company" name="company" autocomplete="organization"></div>
+          <div class="field field-full"><label for="interest">I'm interested in</label>
+            <select id="interest" name="interest">
+              <option>Buying leads / calls</option><option>Publishing traffic</option><option>Affiliate partnership</option><option>Live transfers</option><option>General question</option>
+            </select>
+          </div>
+          <div class="field field-full"><label for="message">Message *</label><textarea id="message" name="message" required></textarea></div>
+          <label class="consent field-full"><input type="checkbox" required><span>I agree that NextGenLeadNetwork may contact me by email and phone about my inquiry. Consent is not a condition of purchase.</span></label>
+          <button class="button button-primary" type="submit">Send message <span aria-hidden="true">→</span></button>
+          <p class="form-note" id="form-note" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <div class="cta wrap">
+        <div class="cta-inner">
+          <div><h2>Ready to grow with <span class="accent">NextGenLeadNetwork?</span></h2><p>Apply as a publisher, affiliate or advertiser. Every application is reviewed by our partnerships team.</p></div>
+          <div class="actions"><a class="button button-primary" href="#contact">Become a Partner <span aria-hidden="true">→</span></a><a class="button button-secondary" href="#contact">Talk to Sales</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">◉</span><span>NextGen<em>Lead</em>Network</span></a>
+          <p>Connecting Businesses With High-Intent Customers. Premium Leads. Quality Calls. Real Performance.</p>
+          <a class="text-link" href="#contact">Become a Partner <span aria-hidden="true">→</span></a>
+        </div>
+        <div><h4>Network</h4><ul><li><a href="#about">About Us</a></li><li><a href="#how-it-works">How It Works</a></li><li><a href="#verticals">Verticals</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+        <div><h4>Partners</h4><ul><li><a href="#publishers">Publishers</a></li><li><a href="#advertisers">Advertisers</a></li><li><a href="#solutions">Solutions</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div><h4>Get started</h4><ul><li><a href="#contact">Become a Partner</a></li><li><a href="#contact">Talk to Sales</a></li><li><a href="#faq">Frequently Asked Questions</a></li></ul></div>
+      </div>
+      <div class="copyright"><span>© 2026 NextGenLeadNetwork. All rights reserved.</span><span>Privacy Policy &nbsp; · &nbsp; Terms and Conditions</span></div>
+    </div>
+  </footer>
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isOpen));
+      menuButton.setAttribute("aria-label", isOpen ? "Open menu" : "Close menu");
+      navLinks.classList.toggle("open", !isOpen);
+    });
+
+    navLinks.addEventListener("click", (event) => {
+      if (event.target.closest("a")) {
+        navLinks.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open menu");
+      }
+    });
+
+    document.querySelector("#contact-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const note = document.querySelector("#form-note");
+      note.textContent = "Thanks for your interest. This demo form is not connected to a message service yet.";
+      note.hidden = false;
+      event.currentTarget.reset();
+    });
+  </script>
+</body>
+</html>
